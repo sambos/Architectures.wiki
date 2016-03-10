@@ -8,7 +8,7 @@ Three components
 * `Batch Layer`   - all data is ingested into this layer, batch processing is applied, Machine learning model is built, which is fed to Speed layer for predication
 * `Service Layer`  - for querying or taking action on data produced by speed and batch layers.
 
-![Lambda Architecture](http://www.ymc.ch/wp-content/uploads/2013/03/Lambda_Arch2-613x4881.jpg)   
+![Lambda Architecture](http://www.indix.com/wp-content/uploads/2014/08/lambda_architecture_at_indix.png)   
 
 Its kind of named Lambda (&lambda;) as its following two paths from Data.
 
