@@ -1,7 +1,7 @@
 ### Placeholder for New Architecture concepts and some POC works
 
 ### Lambda architecture
-[What is Labda Architecture](https://youtu.be/fPlgoTLJh38)
+[What is Lambda Architecture](https://youtu.be/fPlgoTLJh38)
 
 Three components   
 * `Speed Layer`  - new data is ingested into this layer (via Spark Streaming or other interfaces) where its processed for prediction using MLIB (this layer uses ML Model produced from Batch Layer)
