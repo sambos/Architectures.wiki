@@ -1,4 +1,3 @@
-### Placeholder for New Architecture concepts and some POC works
 
 ### Lambda architecture
 [What is Lambda Architecture](https://youtu.be/fPlgoTLJh38)
