@@ -35,3 +35,69 @@ That's it !!!
 ## Access Hue URL
 http://localhost:8888/
 
+
+## Configure HBASE
+
+`Note:-` default configuration uses standalone mode which will use local file system. To enable to use hdfs, you will need distributed mode, set hbase.cluster.distributed=true
+
+edit /etc/hbase/conf/hbase-site.xml with :
+```xml
+<configuration>
+  <property>
+    <name>hbase.cluster.distributed</name>
+    <value>true</value>
+  </property>
+  <property>
+    <name>hbase.zookeeper.quorum</name>
+    <value>localhost</value>
+  </property>
+
+  <property>
+    <name>hbase.zookeeper.property.clientPort</name>
+    <value>2181</value>
+  </property>
+
+  <property>
+    <name>hbase.rootdir</name>
+    <value>hdfs://localhost:8020/hbase</value>
+  </property>
+
+  <property>
+    <name>zookeeper.znode.parent</name>
+    <value>/hbase</value>
+  </property>
+</configuration>
+```
+
+export your JAVA_HOME if not done yet..
+export JAVA_HOME=/usr/lib/jvm/java-7-oracle/
+
+```
+Change permissions on /hbase
+sudo -u hdfs hadoop fs -chown hbase:hbase /hbase
+
+su - hdfs
+hdfs dfs -chown -R root:hdfs /hbase
+```
+
+**Start Zookeeper**   
+/usr/lib/zookeeper/bin/zkServer.sh start
+
+**Start Region Server**   
+/usr/lib/hbase/bin/hbase regionserver start &
+
+**Start Master**   
+/usr/lib/hbase/bin/hbase master start &
+
+**Test with HBase Commands**   
+```txt
+
+
+list
+create 'ns:t1','f1'
+disable 't1'
+drop 't1'
+user_permission 't1'
+
+```
+
