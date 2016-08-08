@@ -5,7 +5,7 @@
 Three components   
 * `Speed Layer`  - new data is ingested into this layer (via Spark Streaming or other interfaces) where its processed for prediction using MLIB (this layer uses ML Model produced from Batch Layer)
 * `Batch Layer`   - all data is ingested into this layer, batch processing is applied, Machine learning model is built, which is fed to Speed layer for predication
-* `Service Layer`  - for querying or taking action on data produced by speed and batch layers.
+* `Serving Layer`  - for querying or taking action on data produced by speed and batch layers.
 
 ![Lambda Architecture](http://www.indix.com/wp-content/uploads/2014/08/lambda_architecture_at_indix.png)   
 
