@@ -1,5 +1,5 @@
 ## Hadoop File Formats
-Hadoop also supports following file formats. The choice of these file formats is a design choice and its own pros and cons.
+Hadoop also supports following file formats. Following are main points when choosing one over the other.
 * Avro
 * Parquet
 
