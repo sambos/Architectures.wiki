@@ -1,5 +1,8 @@
 
 ## Dataprocessing architectures
+* Lambda architecture
+* Kappa architecture
+
 ### Lambda architecture
 [What is Lambda Architecture](https://youtu.be/fPlgoTLJh38)
 
