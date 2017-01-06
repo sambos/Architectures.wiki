@@ -1,4 +1,5 @@
 
+## Dataprocessing architectures
 ### Lambda architecture
 [What is Lambda Architecture](https://youtu.be/fPlgoTLJh38)
 
@@ -11,6 +12,8 @@ Three components
 
 Its kind of named Lambda (&lambda;) as its following two paths from Data.
 
+### Kappa architecture
+Its a simplified version of Lambda architecture with batch layer removed. Data is fed through the streaming layer 
 ### Machine Learning   
 
 Machine Learning with Vowpal Wabbit - a great online learner
