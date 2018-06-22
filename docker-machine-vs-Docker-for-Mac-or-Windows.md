@@ -1,0 +1,38 @@
+## Brief on Docker Terminology
+
+`Advantage of Docker:` Ability to run docker images on any OS   
+`Docker Image:` Lightweight, stand-alone executable package that includes everything needed to run a software. 
+
+### _Kernel differences between Linux, Windows and Mac:_   
+**On Linux:** Docker directly leverages kernel of the host system. Also File system mounts are native.   
+**On Windows & Mac:** Docker starts a virtual machine with a small Linux installed and runs Docker Containers in it. File sytem mounts are NOT native and need a helper system (docker provides as well).
+
+**Docker Machine** (also called _Docker Tool Box_) is a set of tools that let you manage and install Docker Engine on Virtual Hosts using CLI commands. Prior to Docker v1.12, docker machine was the only way to run Docker on Windows or Mac.
+
+* docker-machine is essentially as set of CLI tool that start a boot2docker virtual machine inside a provided hypervisor (e.g. VirtualBox, Parallels, VMWare etc). 
+* File system mounts are either provided via the hypervisor itself or with external tool like NFS (hypervisor is usually slow).
+
+
+### _The New Way_
+Starting with Docker v1.12, the Docker for Mac and Docker for Windows are available as native apps (for Mac and Windows) which does not require you to install separate Hypervisor (VirtualBox).
+
+The docker for Mac has its own hypervisor called _"hyperkit"_  and a shared file system called _"osxfs"_.
+It still starts a virtual machine (under the hood) and hence provides a much easier installation and Linux experience.
+
+
+#### boot2docker
+since we can't run Docker natively on Windows or a Mac, we install a bare-bones Linux VM that can run Docker, and then we communicate with it using a Docker client running on our host (i.e., the terminal on our main OS).
+The main difference is that our "docker" process is running inside a VM, rather than as a native service.
+
+#### Hypervisor
+VirutalBox is a type-2 hypervisor. 
+There are two types of hypervisors: Type 1 and Type 2. 
+* Type 1 hypervisors run directly on the system hardware. They are often referred to as a "native" or "bare metal" or "embedded" hypervisors in vendor literature. 
+* Type 2 hypervisors run on a host operating system. examples: Hyper-V, ESX/ESXi, Xen, XenServer, KVM and OpenVZ
+
+#### Docker Hub
+It provides a cloud based repository for docker publications and packages. Anyone can create, publish their own version.
+
+#### Docker Store
+Not freely accessible but is maintained and managed by validated providers.
+
