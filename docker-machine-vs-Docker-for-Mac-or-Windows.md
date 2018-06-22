@@ -30,6 +30,9 @@ There are two types of hypervisors: Type 1 and Type 2.
 * Type 1 hypervisors run directly on the system hardware. They are often referred to as a "native" or "bare metal" or "embedded" hypervisors in vendor literature. 
 * Type 2 hypervisors run on a host operating system. examples: Hyper-V, ESX/ESXi, Xen, XenServer, KVM and OpenVZ
 
+#### Docker Engine
+Consists of Docker Daemon (server), REST API for interacting with daemon and docker-CLI that talks to daemon through Restful api. Typically docker refers to Docker Engine. [read more](https://docs.docker.com/machine/overview)
+
 #### Docker Hub
 It provides a cloud based repository for docker publications and packages. Anyone can create, publish their own version.
 
