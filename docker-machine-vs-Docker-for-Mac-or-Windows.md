@@ -13,7 +13,7 @@
 * File system mounts are either provided via the hypervisor itself or with external tool like NFS (hypervisor is usually slow).
 
 
-### _The New Way_
+### _The New Way_ (Docker for Mac, Docker for Windows)
 Starting with Docker v1.12, the Docker for Mac and Docker for Windows are available as native apps (for Mac and Windows) which does not require you to install separate Hypervisor (VirtualBox).
 
 The docker for Mac has its own hypervisor called _"hyperkit"_  and a shared file system called _"osxfs"_.
