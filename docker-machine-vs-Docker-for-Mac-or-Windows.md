@@ -36,7 +36,7 @@ There are two types of hypervisors: Type 1 and Type 2.
 Consists of Docker Daemon (server), REST API for interacting with daemon and docker-CLI that talks to daemon through Restful api. Typically docker refers to Docker Engine. [read more](https://docs.docker.com/machine/overview)
 
 #### Docker Hub
-It provides a cloud based repository for docker publications and packages. Anyone can create, publish their own version.
+A store for hosting public docker images that anyone can create and share.
 
 #### Docker Store
 Not freely accessible but is maintained and managed by validated providers.
