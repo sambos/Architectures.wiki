@@ -14,11 +14,11 @@
 
 
 ### _The New Way_ 
-(Docker for Mac, Docker for Windows)
+(Docker for Mac, Docker for Windows - launched as public beta during DockerCon 2016)
 
 Starting with Docker v1.12, the Docker for Mac and Docker for Windows are available as native apps (for Mac and Windows) which does not require you to install separate Hypervisor (VirtualBox).
 
-The docker for Mac has its own hypervisor called _"hyperkit"_  and a shared file system called _"osxfs"_.
+The docker for Mac has its own hypervisor called _"hyperkit"_  and a shared file system called _"osxfs"_. It is deeply integrated with OSX native virtualization, networking and filesystem.
 It still starts a virtual machine (under the hood) and hence provides a much easier installation and Linux experience.
 
 
