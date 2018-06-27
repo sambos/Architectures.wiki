@@ -8,8 +8,10 @@ This link shows a good example - [Understanding CAP Theorem](https://dzone.com/a
 
 _Lower availability or lower consistency may be good enough for one set of applications but not for others._ On the other hand designing for Ideal C and Ideal A is not (or rather may not be) practical due to its cost-benefit.
 
-CAP theorem a very narrow spectrum of fault (network fault) which do occur, but is not the only possible fault. System should be designed in consideration of wide other possibilities that can bring the nodes or partial system (partition) down.
+CAP theorem a very narrow spectrum of fault (network fault) which do occur, but is not the only possible fault. System should be designed in consideration of wide other possibilities (software bug, latency, node failure etc) that may bring the nodes or partial system (partition) down.
 
 ### Linearizability
+This is basically CAP Consistency. Your clients should see only one view/copy of the data served, even though there may be copies (replicas, caches) of the data in multiple places.
+Linearizability is basically consistently providing the same results for the request-B and request-A is made, considering that an event A occured before request-A is made. E.g FIFA 2018 has been just announced and User-A visited the FIFA results Page. Subsequent reloads/requests made by User-B should see the same results seen by User-B. 
 
 ### Serializablility
