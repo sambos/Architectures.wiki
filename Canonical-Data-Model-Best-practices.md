@@ -23,5 +23,5 @@ Best Practices
 * Enforcing CDM on everyone in the org can backfire, especially when updating the fields which can reflect change in multiple services or applications.
 * For microservices, define a light weight canonical model per functional domain. It should not be forced to function as a common model between all the microservices.
 * Don’t push models onto teams; instead let them pull a model into their context when they see a value in doing so.
-* Follow a [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html) pattern when dealing with large CDM.
-### Bounded Context
+* Follow a [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html) pattern when dealing with large CDM - Using fields needed from CDM relevent to the sub-domain.
+
