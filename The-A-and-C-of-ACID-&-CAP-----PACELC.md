@@ -1,5 +1,5 @@
 ## The A and C of ACID & CAP
-_PACELC is the new revised version of CAP_
+_Also see PACELC is the new revised version of CAP_
 
 _The A & C of CAP is not the same as that of ACID, they are different concepts._  CAP Theorem is very simplistic in its statement and does not cover all the causes or solutions to consistency or availability. 
 
@@ -15,7 +15,7 @@ High Availability may not be the same as CAP Availability - Here is a good watch
 
 ### PACELC
 An alternative to CAP Theorem is PACELC
-Trade-offs of Consistency and Availability in the presence of Partition, AND Trade-offs of Latency and Consistency when there is no partition
+* Trade-offs of Consistency and Availability in the presence of Partition, AND Trade-offs of Latency and Consistency when there is no partition
 
 ### Linearizability
 This is basically CAP Consistency. Your clients should see only one view/copy of the data served, even though there may be copies (replicas, caches) of the data in multiple places.
