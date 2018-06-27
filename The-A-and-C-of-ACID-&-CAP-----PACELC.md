@@ -1,4 +1,5 @@
 ## The A and C of ACID & CAP
+_PACELC is the new revised version of CAP_
 
 _The A & C of CAP is not the same as that of ACID, they are different concepts._  CAP Theorem is very simplistic in its statement and does not cover all the causes or solutions to consistency or availability. 
 
