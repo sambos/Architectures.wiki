@@ -12,6 +12,10 @@ CAP theorem a very narrow spectrum of fault (network fault) which do occur, but 
 
 High Availability may not be the same as CAP Availability - Here is a good watch - https://www.youtube.com/watch?v=hUd_9FENShA
 
+### PACELC
+An alternative to CAP Theorem is PACELC
+Trade-offs of Consistency and Availability in the presence of Partition, AND Trade-offs of Latency and Consistency when there is no partition
+
 ### Linearizability
 This is basically CAP Consistency. Your clients should see only one view/copy of the data served, even though there may be copies (replicas, caches) of the data in multiple places.
 Linearizability is basically consistently providing the same results for the request-B and request-A is made, considering that an event A occured before request-A is made. E.g FIFA 2018 has been just announced and User-A visited the FIFA results Page. Subsequent reloads/requests made by User-B should see the same results seen by User-B. 
