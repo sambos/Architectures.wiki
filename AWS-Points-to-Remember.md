@@ -32,6 +32,8 @@ Supported (must enable)
     * All volumes created from that snapshot
     * All snapshots created from that volume 
   * To encrypt an unencrypted volume or snapshot -> create a copy by providing a key and then restore from encrypted copy.
+    * When you copy an unencrypted snapshot that you own, you can encrypt it during the copy process. 
+    * When you copy an encrypted snapshot that you own, you can reencrypt it with a different key during the copy process.
 ### EFS Mount Target
 
 [[https://i.pinimg.com/originals/d8/5b/fe/d85bfe3608c78ddcd7fdd702bfe917c0.jpg]]
