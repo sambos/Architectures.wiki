@@ -63,9 +63,25 @@ Supported (must enable)
 
 * One Virtual Private Gateway can be attached per VPC (Max 5 per Region)
 
+## VPC-VPC Peering
+
 
 #### Key Points:
 * Prefer NAT Gateway to NAT Instance for all IPv4 traffic
+[[https://image.slidesharecdn.com/net303-161215140736/95/aws-reinvent-2016-nextgen-networking-new-capabilities-for-amazons-virtual-private-cloud-net303-20-638.jpg]]
 * for IPv6 use egress-only gateway instead of NAT Gateway
 * Once EFS Mount target in each AZ
 * 
+
+## ELB Sticky Sessions
+
+
+## AWS Aurora
+* It is fault-tolerant and self-healing, replicates six copies of your data across three Availability Zones.
+* Designed for greater than 99.99% availability.
+* Continuously backs up your data in Amazon S3. 
+* Amazon Aurora is designed to automatically detect database crashes and restart without the need for crash recovery or to 
+rebuild the database cache.
+* Failover typically takes less than 30 seconds.
+* You can create up to 15 lowlatency read replicas across three Availability Zones
+
