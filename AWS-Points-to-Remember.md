@@ -54,6 +54,7 @@ Supported (must enable)
 
 [[https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2018/03/23/wordpress-on-aws.png]]
 
+* Allowed block size in VPC is between a /16 netmask (65,536 IP addresses) and /28 netmask (16 IP addresses)
 * Limit of 5 VPC per region (hence a limit of 5 Internet Gateway, one per VPC)
 * Limit of 200 Subnets per VPC
 * Limit of 200 ACLs per VPC (ACL can be associated to more than one subnet)
