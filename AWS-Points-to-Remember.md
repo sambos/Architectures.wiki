@@ -88,11 +88,11 @@ Supported (must enable)
 [Volume Types](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html)
 
 * SSD-backed volumes optimized for frequent read/write operations (small I/O) - Perf Attribute = IOPS
-  * General Purpose SSD (upto 10,000 IOPS)
-  * Provisioned IOPs SSD (> 10,000 IOPS)
+  * General Purpose SSD (upto 10,000 IOPS) - boot volume, general purpose
+  * Provisioned IOPs SSD (> 10,000 IOPS) - for Large Database workloads
     * Max Ratio (Pro IOPS/Volume-Size) = 50:1 `(100 GiB volume ==> upto 50*100 IOPS)`
 * HDD-backed volumes optimized for large streaming workloads - Perf attribute = MiB/s
-  * Throughput optimized HDD
+  * Throughput optimized HDD - For Big data workloads, streaming etc
 
 ## AWS Aurora
 * It is fault-tolerant and self-healing, replicates six copies of your data across three Availability Zones.
