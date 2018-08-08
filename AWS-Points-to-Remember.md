@@ -24,8 +24,14 @@ Supported (must enable)
   * Must be enabled when creating a new file system
   * Encryption and decryption happens transparently
   * Encryption of data at rest and of data in transit can be configured together or separately 
-* `EBS volumes`
-
+* `EBS volumes` (supported by all EBS volumes)
+  * Encryption/Decryption is transparent
+  * Once encrypted EBS volume is created and attached to **supported on certain EC2 instance types**, following is encrypted:
+    * All Data at rest
+    * All data in-transit
+    * All volumes created from that snapshot
+    * All snapshots created from that volume 
+  * To encrypt an unencrypted volume or snapshot -> create a copy by providing a key and then restore from encrypted copy.
 ### EFS Mount Target
 
 [[https://i.pinimg.com/originals/d8/5b/fe/d85bfe3608c78ddcd7fdd702bfe917c0.jpg]]
