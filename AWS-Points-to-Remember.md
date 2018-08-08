@@ -86,3 +86,13 @@ rebuild the database cache.
 * Failover typically takes less than 30 seconds.
 * You can create up to 15 lowlatency read replicas across three Availability Zones
 
+## AWS Storage Gateway
+
+### File Gateway
+[[ https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-7-638.jpg]]
+### Volume Gateway (stored and Cached)
+[[https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-11-638.jpg]]
+
+[[ https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-12-638.jpg]]
+### Tape Gateway
+[[https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-14-638.jpg ]]
