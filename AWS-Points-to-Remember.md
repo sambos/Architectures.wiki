@@ -88,6 +88,7 @@ rebuild the database cache.
 
 ## AWS Storage Gateway
 AWS Storage Gateway is basically an on-premises software appliance that exposes AWS cloud storage to your local environment. You basically deploy the appliance, connect it to the AWS Storage Gateway backend service and create a File Share (S3 or Glacier backed) or Volume (EBS Snapshot backed):
+[Also See How SG Works](https://docs.aws.amazon.com/storagegateway/latest/userguide/images/file-gateway-concepts-diagram.png)
 [[https://docs.aws.amazon.com/storagegateway/latest/userguide/images/file-gateway-concepts-diagram.png]]
 ### File Gateway
 [[ https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-7-638.jpg]]
