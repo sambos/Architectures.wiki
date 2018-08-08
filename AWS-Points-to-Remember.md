@@ -1,7 +1,7 @@
-#### AWS Points to remember
+# AWS Points to remember
 
 
-### Encryption at Rest (and in transit)
+## Encryption at Rest (and in transit)
 Supported by Default:
 * Glacier
 * Storage Gateway
@@ -34,6 +34,11 @@ Supported (must enable)
   * To encrypt an unencrypted volume or snapshot -> create a copy by providing a key and then restore from encrypted copy.
     * When you copy an unencrypted snapshot that you own, you can encrypt it during the copy process. 
     * When you copy an encrypted snapshot that you own, you can reencrypt it with a different key during the copy process.
-### EFS Mount Target
+## EFS Mount Target
 
 [[https://i.pinimg.com/originals/d8/5b/fe/d85bfe3608c78ddcd7fdd702bfe917c0.jpg]]
+
+## Security Groups and ACL 
+[VPC Security Groups](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html)
+
+[[https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/security-diagram.png]]
