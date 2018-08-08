@@ -40,5 +40,32 @@ Supported (must enable)
 
 ## Security Groups and ACL 
 [VPC Security Groups](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_SecurityGroups.html)
+* Upto 500 SG per VPC (per Region)
+* 50 inbound and 50 outbound rules per SG
+* #Rules * #SG per interface <= 250
+* Limit of 200 ACLs per VPC
+* Limit of 20 rules per ACL
 
 [[https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/security-diagram.png]]
+
+## VPC Basics
+* [Ref architecture for Wordpress deploy](https://aws.amazon.com/blogs/architecture/wordpress-best-practices-on-aws)
+* [Wordpress best practices](https://d1.awsstatic.com/whitepapers/wordpress-best-practices-on-aws.pdf)
+
+[[https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2018/03/23/wordpress-on-aws.png]]
+
+* Limit of 5 VPC per region (hence a limit of 5 Internet Gateway, one per VPC)
+* Limit of 200 Subnets per VPC
+* Limit of 200 ACLs per VPC (ACL can be associated to more than one subnet)
+* Limit of 200 route Tables per VPC
+* Limit of 5 IPv4 CIDR Blocks per VPC
+* Limit of 1 IPv6 CIDR Block per VPC
+
+* One Virtual Private Gateway can be attached per VPC (Max 5 per Region)
+
+
+#### Key Points:
+* Prefer NAT Gateway to NAT Instance for all IPv4 traffic
+* for IPv6 use egress-only gateway instead of NAT Gateway
+* Once EFS Mount target in each AZ
+* 
