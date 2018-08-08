@@ -87,7 +87,8 @@ rebuild the database cache.
 * You can create up to 15 lowlatency read replicas across three Availability Zones
 
 ## AWS Storage Gateway
-
+AWS Storage Gateway is basically an on-premises software appliance that exposes AWS cloud storage to your local environment. You basically deploy the appliance, connect it to the AWS Storage Gateway backend service and create a File Share (S3 or Glacier backed) or Volume (EBS Snapshot backed):
+[[https://i1.wp.com/www.jeffreykusters.nl/wp-content/uploads/2018/03/ASS-Storage-Gateway.png]]
 ### File Gateway
 [[ https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-7-638.jpg]]
 ### Volume Gateway (stored and Cached)
