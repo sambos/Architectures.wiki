@@ -1,5 +1,12 @@
 # AWS Points to remember
 
+## Regions & AZs
+
+* Each Amazon EC2 region is designed to be completely isolated from the other Amazon EC2 regions. 
+* Regions are isolated from each other, and AWS don't replicate resources across regions automatically.
+* When you launch an instance, you must select an AMI that's in the same region. If the AMI is in another region, you can copy the AMI to the region you're using.
+
+[[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/images/aws_regions.png]]
 
 ## Encryption at Rest (and in transit)
 Supported by Default:
@@ -45,6 +52,7 @@ Supported (must enable)
 * #Rules * #SG per interface <= 250
 * Limit of 200 ACLs per VPC
 * Limit of 20 rules per ACL
+* Upto 5 SG per EC2 instance
 
 [[https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/security-diagram.png]]
 
@@ -76,6 +84,15 @@ Supported (must enable)
 
 ## ELB Sticky Sessions
 
+## EBS Volume Types
+[Volume Types](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html)
+
+* SSD-backed volumes optimized for frequent read/write operations (small I/O) - Perf Attribute = IOPS
+  * General Purpose SSD (upto 10,000 IOPS)
+  * Provisioned IOPs SSD (> 10,000 IOPS)
+    * Max Ratio (Pro IOPS/Volume-Size) = 50:1 `(100 GiB volume ==> upto 50*100 IOPS)`
+* HDD-backed volumes optimized for large streaming workloads - Perf attribute = MiB/s
+  * Throughput optimized HDD
 
 ## AWS Aurora
 * It is fault-tolerant and self-healing, replicates six copies of your data across three Availability Zones.
