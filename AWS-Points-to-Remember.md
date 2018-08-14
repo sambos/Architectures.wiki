@@ -8,6 +8,13 @@
 
 [[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/images/aws_regions.png]]
 
+## EKS vs ECS
+[EKS vs ECS on AWS](https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/)
+
+## ELB - Elastic Load Balancers
+[Diff between ALB, CLB and NLB] (https://www.sumologic.com/aws/elb/aws-elastic-load-balancers-classic-vs-application/)
+
+
 ## Encryption at Rest (and in transit)
 Supported by Default:
 * Glacier
