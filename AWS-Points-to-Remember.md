@@ -11,6 +11,15 @@
 ## EKS vs ECS
 [EKS vs ECS on AWS](https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/)
 
+There are different solutions available (check on kubernetes.io for more details)
+* Local-machine Solution
+  * Minikube (single-node kubernetes cluster for dev/test)
+* Hosted Solutions
+  * EKS - Elastic Container Service for Kubernetes on AWS (AWS managed)
+  * PKS - Pivotal Container Service for Kubernetes (on premise and public clouds)
+* Turnkey Cloud Solutions
+  * create your own K8s cluster on cloud IaaS providers.
+
 ## ELB - Elastic Load Balancers
 [Diff between ALB, CLB and NLB](https://www.sumologic.com/aws/elb/aws-elastic-load-balancers-classic-vs-application/)
 
