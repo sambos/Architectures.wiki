@@ -12,7 +12,7 @@
 [EKS vs ECS on AWS](https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/)
 
 ## ELB - Elastic Load Balancers
-[Diff between ALB, CLB and NLB] (https://www.sumologic.com/aws/elb/aws-elastic-load-balancers-classic-vs-application/)
+[Diff between ALB, CLB and NLB](https://www.sumologic.com/aws/elb/aws-elastic-load-balancers-classic-vs-application/)
 
 
 ## Encryption at Rest (and in transit)
