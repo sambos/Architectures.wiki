@@ -1,7 +1,9 @@
 ## Docker Swarm or Kubernetes - Which one is best for you ?
 Docker swarm has much more control and flexibility at the expense of complexity in building and maintaining the clusters yourself. Hence its best for small scale development. Bur for larger scale and production ready applications, Kubernetes is recommended. Besides kubernetes is very portable and can run containers with docker, rkt etc..
 
-### Kubernetes
+[[https://cdn.mirantis.com/wp-content/uploads/2016/02/Kubernetes.png]]
+# Kubernetes
+Use [Helm](https://github.com/helm/helm) `package manager` for kubernetes - simplifies deployment and management of kubernetes apps
 
 #### POD
 * Can host grouping of containers, containers share same IPAddress and volumes and are bound to a Node
