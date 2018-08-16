@@ -52,3 +52,7 @@ Prevents Cluster administrators to manually provision PV - manually provisioning
 * Cluster/Storage admins "enable" dynamic provisioning by creating Storage Class
 * Allows to create storage On-Demand - automatically provisions volume in the backend
 * Users consume the same way by creating a PVC - but they can also specify storage class name 
+
+
+#### Kubernetes vs Docker Swarm vs Mesos
+[Comparison](https://thenewstack.io/containers-container-orchestration/)
