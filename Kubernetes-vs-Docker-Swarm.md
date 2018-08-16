@@ -4,10 +4,26 @@ Docker swarm has much more control and flexibility at the expense of complexity 
 ### Kubernetes
 
 #### POD
-* Can host multiple containers, containers share same IPAddress and volumes and are bound to a Node
+* Can host grouping of containers, containers share same IPAddress and volumes and are bound to a Node
 * multi container : One container can serve web traffic, vs other one can pull static content from another resource.
+* Containers are aphemeral. Termination/crash results in loss of data
 #### ReplicaSets
 * Is a POD definition that specifies # of replicas for a POD
 * Ensures a POD is running and creates N copies of a POD
-* Replicated PODs are fungible - no implied order or identity
+* Replicated PODs are fungible - with no implied order or identity
 
+#### Kubernetes Volume Subsystem
+* Is a Directory with some data - accessible by all containers in a POD
+* lifetime of a volume can be independent of a POD for storage persistence
+* THESE VOLUMES CAN BE MOVED from POD to POD
+* A ```Kubernetes Volume plugin``` extends the Kubernetes volume interface to support a block and/or file storage system.
+  * Remote Storage
+    * e.g AWS EBS, GCE Peristence Disk, Azure File Storage, NFS etc.
+  * Epheneral Storage
+    * Lifecycle of a POD - Empty dir - tmpfs
+    * Expose Kubernetes API as a File system for -> Secret, ConfigMap, DownwardAPI
+    * So an application can simply read Secret/ConfigMap as a file
+  * Local Storage
+  * Out of Tree
+  * Other
+    * Host Path
