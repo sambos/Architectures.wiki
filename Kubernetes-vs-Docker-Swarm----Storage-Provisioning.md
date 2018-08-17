@@ -10,6 +10,21 @@ If you are new to helm, [Create your first helm chart](https://docs.bitnami.com/
 
 Developing infrastructure code with Helm is much more structured and easy than with AWS CloudFormation.
 
+### Kubernetes dashboard
+https://github.com/kubernetes/dashboard
+
+```sh
+To deploy Dashboard, execute following command:
+$ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/master/src/deploy/recommended/kubernetes-dashboard.yaml
+
+To access Dashboard from your local workstation you must create a secure channel to your Kubernetes cluster:
+$ kubectl proxy
+
+Now access Dashboard at:
+http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/.
+
+
+```
 ## Kubernetes Concepts for building Stateful Apps
 
 ### POD
