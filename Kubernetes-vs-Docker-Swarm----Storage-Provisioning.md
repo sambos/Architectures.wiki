@@ -2,14 +2,21 @@
 Docker swarm has much more control and flexibility at the expense of complexity in building and maintaining the clusters yourself. Hence its best for small scale development. Bur for larger scale and production ready applications, Kubernetes is recommended. Besides kubernetes is very portable and can run containers with docker, rkt etc..
 
 [[https://cdn.mirantis.com/wp-content/uploads/2016/02/Kubernetes.png]]
-# Kubernetes
+
+## Helm
 Use [Helm](https://github.com/helm/helm) `package manager` for kubernetes - simplifies deployment and management of kubernetes apps
 
-#### POD
+If you are new to helm, [Create your first helm chart](https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/)
+
+Developing infrastructure code with Helm is much more structured and easy than with AWS CloudFormation.
+
+## Kubernetes Concepts for building Stateful Apps
+
+### POD
 * Can host grouping of containers, containers share same IPAddress and volumes and are bound to a Node
 * multi container : One container can serve web traffic, vs other one can pull static content from another resource.
 * Containers are aphemeral. Termination/crash results in loss of data
-#### ReplicaSets
+### ReplicaSets
 * Is a POD definition that specifies # of replicas for a POD
 * Ensures a POD is running and creates N copies of a POD
 * Replicated PODs are fungible - with no implied order or identity
