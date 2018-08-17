@@ -21,7 +21,7 @@ Developing infrastructure code with Helm is much more structured and easy than w
 * Ensures a POD is running and creates N copies of a POD
 * Replicated PODs are fungible - with no implied order or identity
 
-#### Kubernetes Volume Subsystem
+### Kubernetes Volume Subsystem
 * Is a Directory with some data - accessible by all containers in a POD
 * lifetime of a volume can be independent of a POD for storage persistence
 * THESE VOLUMES CAN BE MOVED from POD to POD
@@ -43,17 +43,17 @@ Developing infrastructure code with Helm is much more structured and easy than w
 
 `Kubernetes allows you to reference a volume directly but this is not a recommended practice. Instead using Persistence Volume (PV) and Persistence Volume Claims (PVC) should be used for abstraction.`
 
-#### Persistence Volume
+### Persistence Volume
 * PV is an object that does not have a namespace
 * Only supposed to be accessible by `cluster administrators`
 * PV objects can be backed by any volume provider (AWS, GCE etc) 
 
-#### Persistence Volume Claim
+### Persistence Volume Claim
 When needing storage for a container, You create a `request for storage` which is basically a PVC object - by specifying the storage size in yaml config.
 * Kubernetes automatically makes a particular PVs available to you and binds a PV to PVC.
 * Once bound, that PV cannot be used for any other claim - basically yours.
 
-#### Dynamic Provisioning & Storage Classes
+### Dynamic Provisioning & Storage Classes
 Prevents Cluster administrators to manually provision PV - manually provisioning is a pain
 * Storage Classes - is a new API object (_kind: StorageClass_)
 * Cluster/Storage admins "enable" dynamic provisioning by creating Storage Class
