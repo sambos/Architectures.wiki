@@ -69,6 +69,7 @@ Supported (must enable)
 * Limit of 200 ACLs per VPC
 * Limit of 20 rules per ACL
 * Upto 5 SG per EC2 instance
+* (#VPCs in the region) x (#security groups per VPC) = < 10000.
 
 [[https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/security-diagram.png]]
 
@@ -80,6 +81,8 @@ Supported (must enable)
 
 * Allowed block size in VPC is between a /16 netmask (65,536 IP addresses) and /28 netmask (16 IP addresses)
 * Limit of 5 VPC per region (hence a limit of 5 Internet Gateway, one per VPC)
+* The multiple of the number of VPCs in the region and the number of security groups per VPC cannot exceed 10000.
+  * (#VPCs in the region) x (#security groups per VPC) = < 10000.
 * Limit of 200 Subnets per VPC
 * Limit of 200 ACLs per VPC (ACL can be associated to more than one subnet)
 * Limit of 200 route Tables per VPC
