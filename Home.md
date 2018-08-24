@@ -1,3 +1,18 @@
+# Digital Strategy
+The digital strategy is the number one winning strategy that can lead any business into its value transformation if done the "right way". The basic premise is "Know your customer" better and provide value to the customer as the customer sees.
+
+## SMAC Stack
+As the value is currently seen today in 
+* Social Media
+* Mobile
+* Analytics
+* Cloud
+
+* IOT - is another one that business can leverage
+
+[[https://www.manufacturingtomorrow.com/images/upload/images/image4(1).png]]
+
+
 # Big Data Architectures
 
 ## Dataprocessing architectures
