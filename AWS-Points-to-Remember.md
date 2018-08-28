@@ -1,8 +1,8 @@
 # AWS Points to remember
 
 #### High Availability & Reliability example architectures on AWS - 2(9)'s - 4(9)'s - GOOD READ
-[HA Architectures](https://medium.com/becloudy/architecting-for-reliability-part-3-high-availability-architectures-8dfd0f87d25e)
-[DynamoDB vs Cassandra vs MongoDB](https://blog.panoply.io/dynamodb-vs-mongodb)
+* [HA Architectures](https://medium.com/becloudy/architecting-for-reliability-part-3-high-availability-architectures-8dfd0f87d25e)
+* [DynamoDB vs Cassandra vs MongoDB](https://blog.panoply.io/dynamodb-vs-mongodb)
 
 ## Regions & AZs
 
