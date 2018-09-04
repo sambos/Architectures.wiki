@@ -1,0 +1,29 @@
+## General Architecture Concepts
+
+### Layer vs Tier
+Tiers are the physical deployments of Layers. Tier is a unit of deployment, where as Layer is logical separation of responsibility
+* Layers are simply a way of organizing your software components (presentation, sevice etc..)
+* Tier is where your layers are deployed and run
+
+### Arachitecure Pattern vs Architecture Style vs Design Pattern
+* Architectural Style
+   * Defines the components and connectors (the _What_ part) - Highest level abstraction
+   * Not Domain Specific but applicable in a given development context
+   * e.g Layered, Publish-subscribe, event-driven, Client-Server
+* Architectural Pattern
+   * Defines the implementation stratgies of those components and connectors (the _How_ part) 
+   * A way to implement and archictural style
+   * A Pattern is a general reusable solution to a recurring problem. They solve the problem related to an architectural style.
+   * Are domain specific
+   * n-tier, MVC
+* Design Pattern
+  * More localized in their scope then Architectural Patterns
+  * A way to solve localized problem.
+  * A good architecture always uses design patterns
+  * Factory-method, abstract factory
+
+
+### UML
+[Aggregation vs Composition](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-aggregation-vs-composition/)
+
+### TOGAF vs Zacman
