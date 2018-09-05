@@ -31,7 +31,7 @@ PCF helps you in building cloud native applications without having to worry abou
 
 #### Warden
 * -- Now replaced by Garden
-* Warden is a container implementation used in CF (comparable to Docker)
+* Warden is a container implementation used in CF (predates Docker)
 
 
 
