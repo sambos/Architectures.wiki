@@ -1,0 +1,37 @@
+# Pivotal Cloud Foundry Architecture
+This page is dedicated to understand the PCF Architecture in a simplest way.
+
+* Cloud Foundry - open source multi-cloud PaaS provider
+* PCF - Pivotal managed complete platform offering Cloud Foundry solution [Diff-CF-vs-PCF](https://content.pivotal.io/blog/compounding-open-source-cloud-foundry-value-the-pivotal-difference)
+* PWS - Pivotal Web Services is a PaaS operated by Pivotal - A hosted environment for PCF. Its hosted on AWS and has its own pricing model. You can deploy your own version of PCF on AWS or another IaaS as well.
+* PCF-Dev - Small footprint of PCF to be run on local machine for evaluation.
+
+### What does PCF do ?
+PCF helps you in building cloud native application development. You develop an application and push to PCF, the platform does the rest [deploy process](https://docs.cloudfoundry.org/devguide/deploy-apps/deploy-app.html): 
+* does everything from understanding application dependencies 
+* builds droplet - CF unit of execution
+* selects the appropriate Diego cell to run - Container building 
+* Scaling and wiring up networking and routing
+
+
+#### Diego
+* A self healing container management system.  
+* Attempts to keep the correct number of instances running in Diego Cells to avoid network failures and crashes.
+
+#### Garden
+* Garden is a platform neutral API for creating and running isolated environments (called containers). 
+* Each instance of an app is run inside a garden container
+* Since Garden is built on open standards (supports multiple pluggable backends), its now possible to run Docker images
+
+#### Warden
+* -- Now replaced by Garden
+* Warden is a container implementation used in CF (comparable to Docker)
+
+
+#### Diego cell
+* A VM responsible to run Garden Containers - containerized workloads. 
+* Diego schedules and runs Tasks and Long-Running Processes (LRP)
+
+
+
+
