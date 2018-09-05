@@ -27,3 +27,7 @@ Tiers are the physical deployments of Layers. Tier is a unit of deployment, wher
 [Aggregation vs Composition](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-aggregation-vs-composition/)
 
 ### TOGAF vs Zacman
+
+
+### Design Patterns Review
+[Simple Factory vs Factory method vs Abstract Factory](https://vivekcek.wordpress.com/2013/03/17/simple-factory-vs-factory-method-vs-abstract-factory-by-example/)
