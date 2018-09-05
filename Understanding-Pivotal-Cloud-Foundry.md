@@ -6,6 +6,8 @@ This page is dedicated to understand the PCF Architecture in a simplest way.
 * PWS - Pivotal Web Services is a PaaS operated by Pivotal - A hosted environment for PCF. Its hosted on AWS and has its own pricing model. You can deploy your own version of PCF on AWS or another IaaS as well.
 * PCF-Dev - Small footprint of PCF to be run on local machine for evaluation.
 
+[PCF Arch](https://docs.pivotal.io/pivotalcf/2-2/concepts/diego/diego-architecture.html) vs [CF Arch](https://docs.cloudfoundry.org/concepts/diego/diego-architecture.html)
+
 ### What does PCF do ?
 PCF helps you in building cloud native application development. You develop an application and push to PCF, the platform does the rest [deploy process](https://docs.cloudfoundry.org/devguide/deploy-apps/deploy-app.html): 
 * does everything from understanding application dependencies 
@@ -18,6 +20,10 @@ PCF helps you in building cloud native application development. You develop an a
 * A self healing container management system.  
 * Attempts to keep the correct number of instances running in Diego Cells to avoid network failures and crashes.
 
+#### Diego cell
+* A VM responsible to run Garden Containers - containerized workloads. 
+* Diego schedules and runs Tasks and Long-Running Processes (LRP)
+
 #### Garden
 * Garden is a platform neutral API for creating and running isolated environments (called containers). 
 * Each instance of an app is run inside a garden container
@@ -28,9 +34,6 @@ PCF helps you in building cloud native application development. You develop an a
 * Warden is a container implementation used in CF (comparable to Docker)
 
 
-#### Diego cell
-* A VM responsible to run Garden Containers - containerized workloads. 
-* Diego schedules and runs Tasks and Long-Running Processes (LRP)
 
 
 
