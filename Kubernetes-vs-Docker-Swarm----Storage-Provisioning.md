@@ -6,9 +6,9 @@ Docker swarm has much more control and flexibility at the expense of complexity 
 ## Helm
 Use [Helm](https://github.com/helm/helm) `package manager` for kubernetes - simplifies deployment and management of kubernetes apps
 
-If you are new to helm, [Create your first helm chart](https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/)
+>If you are new to helm, [Create your first helm chart](https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/)
 
-Developing infrastructure code with Helm is much more structured and easy than with AWS CloudFormation.
+>Developing infrastructure code with Helm is much more structured and easy than with AWS CloudFormation.
 
 ### Kubernetes dashboard
 https://github.com/kubernetes/dashboard
