@@ -34,7 +34,14 @@ PCF helps you in building cloud native applications without having to worry abou
 * Warden is a container implementation used in CF (predates Docker)
 
 
+#### BuildPack
+* A framework & Runtime support for an application in a given lang.
+* When Pushed CF automatically detects appropriate buildpack for your app.
+* CF has baseline buildpacks which can be extended for additional functionality support.
 
-
+#### Droplet
+* A CF unit of execution.
+* Its an archive within PAS Runtime(Pivotal Application Service --earler-known-as: Elastic Runtime) ready to run on Diego.
+* droplet is the result of application staging process
 
 
