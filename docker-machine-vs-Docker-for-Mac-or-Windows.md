@@ -48,5 +48,13 @@ A store for hosting public docker images that anyone can create and share.
 #### Docker Store
 Not freely accessible but is maintained and managed by validated providers.
 
+#### Docker Compose
+[Docker Compose](https://docs.docker.com/compose/overview/) is a tool for defining & running multi-container Docker applications. You use a YAML file to configure your application’s services and use the following command:
+```
+docker-compose up 
+# This will create and start all the services from your configuration
+```
+
+
 #### Docker Swarm
 [Docker Swarm Mode](https://docs.docker.com/get-started/part4/)
