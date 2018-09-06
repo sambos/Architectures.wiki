@@ -48,3 +48,5 @@ A store for hosting public docker images that anyone can create and share.
 #### Docker Store
 Not freely accessible but is maintained and managed by validated providers.
 
+#### Docker Swarm
+[Docker Swarm Mode](https://docs.docker.com/get-started/part4/)
