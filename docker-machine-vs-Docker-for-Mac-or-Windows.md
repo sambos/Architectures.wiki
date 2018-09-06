@@ -7,11 +7,18 @@
 **On Linux:** Docker directly leverages kernel of the host system. Also File system mounts are native.   
 **On Windows & Mac:** Docker starts a virtual machine with a small Linux installed and runs Docker Containers in it. File sytem mounts are NOT native and need a helper system (docker provides as well).
 
-**Docker Machine** (also called _Docker Tool Box_) is a set of tools that let you manage and install Docker Engine on Virtual Hosts using CLI commands. Prior to Docker v1.12, docker machine was the only way to run Docker on Windows or Mac.
+**Docker Machine** (also called _Docker Tool Box_) is a set of tools that let you manage and install Docker Hosts (Hosts with Docker Engine running on them) using CLI commands. Prior to Docker v1.12, docker machine was the only way to run Docker on Windows or Mac.
+
+Typically, you install Docker Machine on your local system. 
+* Docker Machine has its own command line client _docker-machine_ and 
+* Docker Engine has a client called _docker_
+
+> `You use docker-machine to install Docker Engine on local or remote virtual hosts. Once installed you use docker commands to run images on them.`
+
 
 * docker-machine is essentially as set of CLI tool that start a boot2docker virtual machine inside a provided hypervisor (e.g. VirtualBox, Parallels, VMWare etc). 
 * File system mounts are either provided via the hypervisor itself or with external tool like NFS (hypervisor is usually slow).
-
+          
 
 ### _The New Way_ 
 (Docker for Mac, Docker for Windows - launched as public beta during DockerCon 2016)
