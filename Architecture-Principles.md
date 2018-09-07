@@ -1,5 +1,10 @@
 ## General Architecture Concepts
 
+Common Architecture Styles/Patterns
+* [top-5-architectures](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
+* TBD
+
+## Common Terms & Definitions
 ### Layer vs Tier
 Tiers are the physical deployments of Layers. Tier is a unit of deployment, where as Layer is logical separation of responsibility
 * Layers are simply a way of organizing your software components (presentation, sevice etc..)
