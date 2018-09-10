@@ -43,3 +43,9 @@ Tiers are the physical deployments of Layers. Tier is a unit of deployment, wher
 
 ### Design Patterns Review
 [Simple Factory vs Factory method vs Abstract Factory](https://vivekcek.wordpress.com/2013/03/17/simple-factory-vs-factory-method-vs-abstract-factory-by-example/)
+
+
+### Other 
+* Design Software with High Cohesion and Low Coupling
+  * Design module to do what it supposed to do 'fully' - rather than doing a lot other things as well.
+  * Low Coupling will ensure less dependency on individual modules, each module can be managed independent or with mininmum changes in some situations.
