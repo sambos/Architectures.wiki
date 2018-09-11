@@ -138,3 +138,9 @@ AWS Storage Gateway is basically an on-premises software appliance that exposes 
 [[ https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-12-638.jpg]]
 ### Tape Gateway
 [[https://image.slidesharecdn.com/3-170425003051/95/deep-dive-on-the-aws-storage-gateway-april-2017-aws-online-tech-talks-14-638.jpg ]]
+
+
+# Other AWS Workload Configurations
+### Connecting On-Premises to AWS for AWS Glue ETL workloads
+[[https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2018/08/13/GlueOnPrem1.png]]
+
