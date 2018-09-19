@@ -7,6 +7,7 @@ This page is dedicated to understand the PCF Architecture in a simplest way.
 * **PCF-Dev** - Small footprint of PCF to be run on local machine for evaluation. Runs with basic services installed like Spring Cloud Services (SCS), MySQL, Redis databases and RabbitMQ broker. If you want to run it locally with SCS you need more than 6GB RAM free.
 
 > [PCF Arch](https://docs.pivotal.io/pivotalcf/2-2/concepts/diego/diego-architecture.html) vs [CF Arch](https://docs.cloudfoundry.org/concepts/diego/diego-architecture.html)
+>[Diego Design Notes](https://github.com/cloudfoundry/diego-design-notes#what-are-all-these-repos-and-what-do-they-do)
 
 ### What does PCF do ?
 PCF helps you in building cloud native applications without having to worry about managing infrastructure and portability across multiple clould provider issues. You develop an application and push to PCF, the platform does the rest [deploy process](https://docs.cloudfoundry.org/devguide/deploy-apps/deploy-app.html): 
