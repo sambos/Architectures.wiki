@@ -10,6 +10,9 @@ This page is dedicated to understand the PCF Architecture in a simplest way.
 
 >[Diego Design Notes](https://github.com/cloudfoundry/diego-design-notes#what-are-all-these-repos-and-what-do-they-do)
 
+> DEA vs Diego (old and new)
+[DEA vs Diego](https://docs.cloudfoundry.org/concepts/diego/dea-vs-diego.html)
+
 ### What does PCF do ?
 PCF helps you in building cloud native applications without having to worry about managing infrastructure and portability across multiple clould provider issues. You develop an application and push to PCF, the platform does the rest [deploy process](https://docs.cloudfoundry.org/devguide/deploy-apps/deploy-app.html): 
 * does everything from understanding application dependencies 
@@ -21,10 +24,12 @@ PCF helps you in building cloud native applications without having to worry abou
 #### Diego
 * A self healing container management system.  
 * Attempts to keep the correct number of instances running in Diego Cells to avoid network failures and crashes.
+* pre-Diego -> DEA - (Droplet Execution Environment) was the Old version 
 
 #### Diego cell
 * A VM responsible to run Garden Containers - containerized workloads. 
 * Diego schedules and runs Tasks and Long-Running Processes (LRP)
+* pre-Diego -> called DEA Node
 
 #### Garden
 * Garden is a platform neutral API for creating and running isolated environments (called containers). 
