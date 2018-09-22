@@ -24,9 +24,11 @@ PCF helps you in building cloud native applications without having to worry abou
 
 
 #### Diego
-* A self healing container management system.  
+* A self healing container management system.  (resp for container placement & lifecycle)
 * Attempts to keep the correct number of instances running in Diego Cells to avoid network failures and crashes.
-* pre-Diego -> DEA - (Droplet Execution Environment) was the Old version 
+* Relies on consistent datastore (MySQL or Postgres)
+* Component discovery and coordination is done by using Consul (now replaced by locket) - since noticed some issues with consul and Bosh.
+* pre-Diego -> DEA - (Droplet Execution Agent) was the Old version 
 
 #### Diego cell
 * A VM responsible to run Garden Containers - containerized workloads. 
@@ -34,8 +36,10 @@ PCF helps you in building cloud native applications without having to worry abou
 * pre-Diego -> called DEA Node
 
 #### Garden
-* Garden is a platform neutral API for creating and running isolated environments (called containers). 
-* Each instance of an app is run inside a garden container
+* A CF Container Engine
+* Responsible for creating containers and runngin application processes in them
+* Garden visibility is local to itselft and Diego connects it to the rest of PCF
+* Garden has a platform neutral API for creating and running isolated environments (called containers). 
 * Since Garden is built on open standards (supports multiple pluggable backends), its now possible to run Docker images
 
 #### Warden
