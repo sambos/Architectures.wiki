@@ -12,6 +12,9 @@ This page is dedicated to understand the PCF Architecture in a simplest way.
 
 >[DEA vs Diego (old vs new)](https://docs.cloudfoundry.org/concepts/diego/dea-vs-diego.html)
 
+### Terminology
+* [Orgs, Spaces, Roles](https://nikgrozev.com/2017/01/29/cloud-foundry-part-1-orgs-spaces-buildpacks-and-services/)
+
 ### What does PCF do ?
 PCF helps you in building cloud native applications without having to worry about managing infrastructure and portability across multiple clould provider issues. You develop an application and push to PCF, the platform does the rest [deploy process](https://docs.cloudfoundry.org/devguide/deploy-apps/deploy-app.html): 
 * does everything from understanding application dependencies 
