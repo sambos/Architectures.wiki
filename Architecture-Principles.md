@@ -9,7 +9,7 @@ Common Architecture Styles/Patterns
 
 ## Cloud
 * [6 R's for Cloud Migration](https://spr.com/6-rs-of-a-cloud-migration/)
-* TBD
+* [Re-Host, Re-Platform, Re-enginner strategies](https://www.forbes.com/sites/forbestechcouncil/2018/03/23/the-best-cloud-migration-path-lift-and-shift-replatform-or-refactor/#6baf14444f51)
 
 ## Common Terms & Definitions
 ### Layer vs Tier
