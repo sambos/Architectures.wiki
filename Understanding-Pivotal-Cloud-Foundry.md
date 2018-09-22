@@ -37,7 +37,7 @@ PCF helps you in building cloud native applications without having to worry abou
 
 #### Garden
 * A CF Container Engine
-* Responsible for creating containers and runngin application processes in them
+* Responsible for creating containers and running/managing application processes in them
 * Garden visibility is local to itselft and Diego connects it to the rest of PCF
 * Garden has a platform neutral API for creating and running isolated environments (called containers). 
 * Since Garden is built on open standards (supports multiple pluggable backends), its now possible to run Docker images
