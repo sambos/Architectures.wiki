@@ -11,7 +11,7 @@ Common Architecture Styles/Patterns
 * Cloud Migration Strategies
   * [6 R's for Cloud Migration](https://spr.com/6-rs-of-a-cloud-migration/)
   * [Re-Host, Re-Platform, Re-enginner strategies](https://www.forbes.com/sites/forbestechcouncil/2018/03/23/the-best-cloud-migration-path-lift-and-shift-replatform-or-refactor/#6baf14444f51)
-  * [3 migration strategies](https://www.einfochips.com/blog/application-migration-strategies-rehost-vs-replatform-vs-refactor-when-to-use-which/)
+  * [Possible migration strategies](https://www.einfochips.com/blog/application-migration-strategies-rehost-vs-replatform-vs-refactor-when-to-use-which/)
 * Deployment Strategies
   * [Deployment Strategies](https://thenewstack.io/deployment-strategies/)
 
