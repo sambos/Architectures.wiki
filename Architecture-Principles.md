@@ -14,6 +14,8 @@ Common Architecture Styles/Patterns
   * [Possible migration strategies](https://www.einfochips.com/blog/application-migration-strategies-rehost-vs-replatform-vs-refactor-when-to-use-which/)
 * Deployment Strategies
   * [Deployment Strategies](https://thenewstack.io/deployment-strategies/)
+  * [k8s deployment strategies with worked Examples](https://github.com/ContainerSolutions/k8s-deployment-strategies)
+
 
 
 ## Common Terms & Definitions
