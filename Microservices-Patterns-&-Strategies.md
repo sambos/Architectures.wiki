@@ -1,5 +1,6 @@
 
 * [Microservices Patterns](https://microservices.io/patterns/microservices.html)
+* [Saga Pattern - for Transactional services](https://microservices.io/patterns/data/saga.html)
 * [Service Mesh Pattern using SideCar](https://medium.com/microservices-in-practice/service-mesh-for-microservices-2953109a3c9a)
   * [Isolating application-networking functions from appliction code using Service Mesh (Istio & Envoy)](https://thenewstack.io/microservicing-with-envoy-istio-and-kubernetes/)
 
