@@ -26,15 +26,29 @@ http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-da
 
 ```
 ## Kubernetes Concepts for building Stateful Apps
-
+* [Little old but nice detailed explanation of kubernetes concepts](https://medium.freecodecamp.org/learn-kubernetes-in-under-3-hours-a-detailed-guide-to-orchestrating-containers-114ff420e882)
 ### POD
 * Can host grouping of containers, containers share same IPAddress and volumes and are bound to a Node
 * multi container : One container can serve web traffic, vs other one can pull static content from another resource.
 * Containers are aphemeral. Termination/crash results in loss of data
+
+### Services
+* Entry point to the pods what provide the same functional service - does heavy lifting, of discovering services and load balancing between them 
+* object abstraction that sits in front of a set of Pods and provides a static virtual IP (VIP) address and DNS name. 
+* Main purpose --> provide stable networking for groups of Pods.
+* Can also be used to provision cloud-native load balancers (provide load balancing of requests coming in to the cluster from external sources)
+
+ [[https://cdn-images-1.medium.com/max/1600/1*nFNYyevWnLxgpfGSq5X_pg.png]]
 ### ReplicaSets
 * Is a POD definition that specifies # of replicas for a POD
 * Ensures a POD is running and creates N copies of a POD
 * Replicated PODs are fungible - with no implied order or identity
+
+### Deployments
+* Higher level abstraction is a “controller” that wraps around a set of Pods and adds things such as scalability, rolling updates, and simple rollbacks.
+  * (comparable to _docker service_ in swarm that wraps around a container and adds things such as scalability and rolling updates)
+* specifies # of pod replica to deploy and their spec - [see here for details](https://docs.docker.com/docker-cloud/migration/kube-primer/#deployments)
+[[https://docs.docker.com/docker-cloud/migration/images/kube-manifest.png]]
 
 ### Kubernetes Volume Subsystem
 * Is a Directory with some data - accessible by all containers in a POD
@@ -78,3 +92,6 @@ Prevents Cluster administrators to manually provision PV - manually provisioning
 
 ### Kubernetes vs Docker Swarm vs Mesos
 [Comparison](https://thenewstack.io/containers-container-orchestration/)
+
+
+[[https://cdn-images-1.medium.com/max/1600/1*omxbZosFjTQZHC9jUelUjw.png]]
