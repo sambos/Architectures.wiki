@@ -25,3 +25,5 @@ Cloud Native generally applies to architecting and desining applications that ca
 | **zuul** | Intelligent Routing - Reverse Proxy |
 | Feign | Declarative Webservice Client |
 | Archaius | External Configuration |
+
+[[https://i.stack.imgur.com/v5r46.png]]
