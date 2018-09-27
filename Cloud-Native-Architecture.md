@@ -1,6 +1,6 @@
 ## Cloud Native Principles
 Cloud Native is a style of application development that encourages easy adoption of best practices in the areas of continuous delivery and value-driven development.
-* [Pivotal Cloud Native definition](https://pivotal.io/cloud-native)
+* [Pivotal Cloud Native definition](https://pivotal.io/cloud-native) - [read more](https://dzone.com/articles/implementing-cloud-native-enterprise-applications)
 * Use DevOps/DevSecOps 
 * Use convention over configuration
 * Follow [12-Factor](https://12factor.net/) Princiles (Heroku proj)
