@@ -37,6 +37,11 @@ http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-da
 * object abstraction that sits in front of a set of Pods and provides a static virtual IP (VIP) address and DNS name. 
 * Main purpose --> provide stable networking for groups of Pods.
 * Can also be used to provision cloud-native load balancers (provide load balancing of requests coming in to the cluster from external sources)
+*  Services allow your applications to receive traffic. Services can be exposed in different ways by specifying a _type_ in the _ServiceSpec_
+   * _ClusterIP_ (default)  - Exposes the service on an internel cluster IP - only accessible from within cluster
+   * _NodePort_ - Makes a Service accessible from outside the cluster using <NodeIP>:<NodePort>
+   * _LoadBalancer_ - Creates an external load balancer and assigns a fixed, external IP to the Service.
+   * _ExternalName_ - Exposes using a name specified by _externalName_ in the spec - requires v1.7 or higher of kube-dns.
 
  [[https://cdn-images-1.medium.com/max/1600/1*nFNYyevWnLxgpfGSq5X_pg.png]]
 ### ReplicaSets
