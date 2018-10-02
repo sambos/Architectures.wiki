@@ -1,7 +1,7 @@
 ## Brief on Docker Terminology
 
 >[Good tutorials on docker containers - to get started](https://training.play-with-docker.com/)   
-> [DockerCon 2017](https://youtu.be/M7ZBF-JJWVU)
+> [DockerCon 2017](https://youtu.be/M7ZBF-JJWVU) - containers vs vm - how to choose 
 
 `Advantage of Docker:` Ability to run docker images on any OS   
 `Docker Image:` Lightweight, stand-alone executable package that includes everything needed to run a software. 
