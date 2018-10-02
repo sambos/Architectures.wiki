@@ -6,8 +6,16 @@
 `Advantage of Docker:` Ability to run docker images on any OS   
 `Docker Image:` Lightweight, stand-alone executable package that includes everything needed to run a software. 
 
-Containers can run on bare-metal hardware (all containers share the same kernel) vs within a virutal machine (provides an vm isolation). Containers running on bare metail has better performance than on vm. When choosing, factors to look into are Performance, scalability and Cost reduction and security.
-* For windows - [see](https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-containers/hyperv-container) `windows server containers` vs `Hyper-V` containers
+Containers can run on bare-metal hardware (all containers share the same kernel) vs within a virutal machine (provides an vm isolation). Containers running on bare metail has better performance than on vm. 
+When choosing, factors to look into are :
+* Performance
+* Scalability
+* Cost reduction
+* Security and 
+* Leveraging existing skillset.
+
+>[`windows server containers` vs `Hyper-V` containers](https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-containers/hyperv-container) 
+
 ### _Kernel differences between Linux, Windows and Mac:_   
 **On Linux:** Docker directly leverages kernel of the host system. Also File system mounts are native.   
 **On Windows & Mac:** Docker starts a virtual machine with a small Linux installed and runs Docker Containers in it. File sytem mounts are NOT native and need a helper system (docker provides as well).
