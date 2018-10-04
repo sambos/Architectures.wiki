@@ -1,6 +1,6 @@
 ## Brief on Docker Terminology
 
->[Good tutorials on docker containers - to get started](https://training.play-with-docker.com/)   
+> [Good tutorials, Play with Docker - self paced](https://training.play-with-docker.com/)   
 > [DockerCon 2017](https://youtu.be/M7ZBF-JJWVU) - containers vs vm - how to choose    
 > [Docker Networking - bridge/overlay/McVlan](https://www.youtube.com/watch?v=2vcLgcH_hDI)    
 > [Docker Advanced Networking concepts](https://www.youtube.com/watch?v=Xxhhdo2e-DA)
