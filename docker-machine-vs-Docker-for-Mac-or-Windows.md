@@ -2,7 +2,8 @@
 
 >[Good tutorials on docker containers - to get started](https://training.play-with-docker.com/)   
 > [DockerCon 2017](https://youtu.be/M7ZBF-JJWVU) - containers vs vm - how to choose    
-> [Docker Networking - bridge vs overlay](https://www.youtube.com/watch?v=2vcLgcH_hDI)
+> [Docker Networking - bridge/overlay/McVlan](https://www.youtube.com/watch?v=2vcLgcH_hDI)    
+> [Docker Advanced Networking concepts](https://www.youtube.com/watch?v=Xxhhdo2e-DA)
 
 `Advantage of Docker:` Ability to run docker images on any OS   
 `Docker Image:` Lightweight, stand-alone executable package that includes everything needed to run a software. 
