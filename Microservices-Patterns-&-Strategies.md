@@ -1,9 +1,11 @@
 
 * [Microservices Patterns](https://microservices.io/patterns/microservices.html)
 * [Saga Pattern - for Transactional services](https://microservices.io/patterns/data/saga.html)
+* [Mo -> Mi - role of Edge Gateway or API Gateway](https://blog.getambassador.io/using-api-gateways-to-facilitate-your-transition-from-monolith-to-microservices-5e630da24717)
+### Service Mesh
 * [Service Mesh Pattern using SideCar](https://medium.com/microservices-in-practice/service-mesh-for-microservices-2953109a3c9a)
   * [Isolating application-networking functions from appliction code using Service Mesh (Istio & Envoy)](https://thenewstack.io/microservicing-with-envoy-istio-and-kubernetes/)
-
+* [Introduction to modern n/w load balancing/proxiying](https://blog.envoyproxy.io/introduction-to-modern-network-load-balancing-and-proxying-a57f6ff80236)
 
 
 ### Best Practices
