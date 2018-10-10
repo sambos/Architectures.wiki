@@ -7,11 +7,15 @@
 * Its a single threaded model, each request is handled by a single thread sequentially.
 
 `NPM` - Node Package Manager
-* manages javascript package dependencies
+* manages package dependencies for NodeJs. 
 * When you install Node the NPM (Node package manager for nodeJS) comes along with it.
 * package contains one or more modules.
 * modules are javascript libraries that you can include as dependencies.
 * npm manages package dependencies by using a special file called _package.json_
+
+`Bower` 
+* is another package manager but is used for managing front end dependencies like jquery, angular, react, ember, knockout, backbone
+* configuration goes into bower.json
 
 `package.json` 
 * must be in the root of the project
@@ -28,7 +32,7 @@ npm install <package-name> --save-dev
 [[http://www.mcs.csueastbay.edu/~grewe/CS3520/Mat/NodeJS/nodejs_express_files1.png]]
 
 `Grunt'
-* 
+* Grunt is a JavaScript task runner, a tool used to automatically perform frequent tasks such as minification, compilation, unit testing, and linting
 
 ## Minification, Transpile, Linting, ECMAScript6
 How Javascript is run in browsers, 
