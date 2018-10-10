@@ -1,4 +1,10 @@
+### Pre-Requisites for Micro-services
+Following are essential principles to evaluate if your applications can embrace micro-services based architectures, these are also outlined in [MartinFowler's work on microservices pre-requisites](https://martinfowler.com/bliki/MicroservicePrerequisites.html)
+* Rapid Provisioning
+* Basic Monitoring
+* Rapid Deployment
 
+### Patterns
 * [Microservices Patterns](https://microservices.io/patterns/microservices.html)
 * [Saga Pattern - for Transactional services](https://microservices.io/patterns/data/saga.html)
 * [Mo -> Mi - role of Edge Gateway or API Gateway](https://blog.getambassador.io/using-api-gateways-to-facilitate-your-transition-from-monolith-to-microservices-5e630da24717)
