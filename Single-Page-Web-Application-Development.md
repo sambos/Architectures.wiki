@@ -31,7 +31,7 @@ npm install <package-name> --save-dev
 
 [[http://www.mcs.csueastbay.edu/~grewe/CS3520/Mat/NodeJS/nodejs_express_files1.png]]
 
-`Grunt'
+`Grunt`
 * Grunt is a JavaScript task runner, a tool used to automatically perform frequent tasks such as minification, compilation, unit testing, and linting
 
 ## Minification, Transpile, Linting, ECMAScript6
