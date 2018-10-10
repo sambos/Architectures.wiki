@@ -1,8 +1,8 @@
 ### Pre-Requisites for Micro-services
 Following are essential principles to evaluate if your applications can embrace micro-services based architectures, these are also outlined in [MartinFowler's work on microservices pre-requisites](https://martinfowler.com/bliki/MicroservicePrerequisites.html)
-* Rapid Provisioning
-* Basic Monitoring
-* Rapid Deployment
+* Rapid Provisioning - how quickly you can provision
+* Basic Monitoring - how quickly you can monitor & detect problems
+* Rapid Deployment - embracing DevOps culture
 
 ### Patterns
 * [Microservices Patterns](https://microservices.io/patterns/microservices.html)
