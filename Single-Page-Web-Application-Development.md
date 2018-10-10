@@ -4,6 +4,7 @@
 
 `NodeJS`
 * Its an opensource standalone javascript runtime environment (that can execute outside browser)
+* Its a single threaded model, each request is handled by a single thread sequentially.
 
 `NPM` - Node Package Manager
 * manages javascript package dependencies
@@ -11,6 +12,10 @@
 * package contains one or more modules.
 * modules are javascript libraries that you can include as dependencies.
 * npm manages package dependencies by using a special file called _package.json_
+
+`package.json` 
+* must be in the root of the project
+* running 'npm install' in the project root will detect this file, install the listed dependencies and build the project
 * [Package.json Intro](https://www.youtube.com/watch?v=_eRwjuIDJ2Y)
 
 ```
@@ -18,6 +23,13 @@
 npm install <package-name> --save
 npm install <package-name> --save-dev
 ```
+**Nodes project structure:**
+
+[[http://www.mcs.csueastbay.edu/~grewe/CS3520/Mat/NodeJS/nodejs_express_files1.png]]
+
+`Grunt'
+* 
+
 ## Minification, Transpile, Linting, ECMAScript6
 How Javascript is run in browsers, 
 ## React JS
