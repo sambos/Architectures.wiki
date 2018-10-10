@@ -3,7 +3,7 @@ Cloud Native generally applies to architecting and desining applications that ca
  
 
 * [Pivotal Cloud Native definition](https://pivotal.io/cloud-native) - [read more](https://dzone.com/articles/implementing-cloud-native-enterprise-applications)
-* [Adopt Cloud Migration and Deployment strategies](../Architecture-Principles)
+* [Adopt Cloud Migration and Deployment strategies](../wiki/Architecture-Principles)
 * Use DevOps/DevSecOps 
 * Use convention over configuration
 * Follow [12-Factor](https://12factor.net/) Princiles (Heroku proj)
