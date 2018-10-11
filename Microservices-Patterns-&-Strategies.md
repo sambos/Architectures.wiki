@@ -12,7 +12,7 @@ Following are essential principles to evaluate if your applications can embrace 
 * [Service Mesh Pattern using SideCar](https://medium.com/microservices-in-practice/service-mesh-for-microservices-2953109a3c9a)
   * [Isolating application-networking functions from appliction code using Service Mesh (Istio & Envoy)](https://thenewstack.io/microservicing-with-envoy-istio-and-kubernetes/)
 * [Introduction to modern n/w load balancing/proxiying](https://blog.envoyproxy.io/introduction-to-modern-network-load-balancing-and-proxying-a57f6ff80236)
-
+* [Simplifying micro-services with Istio](https://medium.com/google-cloud/simplifying-microservices-with-istio-in-google-kubernetes-engine-part-i-849555f922b8)
 
 ### Best Practices
 Strategies for breaking monoliths into microservices
