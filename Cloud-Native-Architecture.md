@@ -6,7 +6,8 @@ Cloud Native generally applies to architecting and desining applications that ca
 * [Adopt Cloud Migration and Deployment strategies](../wiki/Architecture-Principles)
 * Use DevOps/DevSecOps 
 * Use convention over configuration
-* Follow [12-Factor](https://12factor.net/) Princiles (Heroku proj)
+* Follow [12-Factor](https://12factor.net/) Principles (Heroku proj)
+  * 3 additional: telemetry, API, security
 * Establish a contract between apps and underlying platform
 * Cloud Native apps are Ephemeral, minimize/eliminate dependency on underlying platform
 * Deployable as JAR file (exampl for java apps), Application is self contained
