@@ -12,9 +12,10 @@
 * package contains one or more modules.
 * modules are javascript libraries that you can include as dependencies.
 * npm manages package dependencies by using a special file called _package.json_
+*  Npm provides Dependencies and DevDependencies. dev-dependencies are modules required during development/testing, while dependencies are modules required at runtime.
 
-`Bower` 
-* is another package manager but is used for managing front end dependencies like jquery, angular, react, ember, knockout, backbone
+`Bower` - `Deprecated - its is recommended to use npm and webpack instead`
+* is another package manager but is used for managing front end dependencies like html, css, js, jquery etc
 * configuration goes into bower.json
 
 `package.json` 
