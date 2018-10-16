@@ -18,6 +18,9 @@ Common Architecture Styles/Patterns
   * [k8s deployment strategies with worked Examples](https://github.com/ContainerSolutions/k8s-deployment-strategies)
 
 
+## Serverless
+* [Awesome Serverless](https://github.com/anaibol/awesome-serverless) - List of awesome solutions and resources for serverless applications
+
 
 ## Common Terms & Definitions
 ### Layer vs Tier
