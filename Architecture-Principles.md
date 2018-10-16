@@ -21,7 +21,8 @@ Common Architecture Styles/Patterns
 ## Serverless
 Mostly suited for batch and event-driven workloads. Something that need variable resources for a short (not continuous) period of time.
 * [Awesome Serverless](https://github.com/anaibol/awesome-serverless) - List of awesome solutions and resources for serverless applications
-
+* Serverless Framework
+* AWS SAM (Serverless Application Modules)
 
 ## Common Terms & Definitions
 ### Layer vs Tier
