@@ -1,7 +1,7 @@
 ## General Architecture Concepts
 
 Common Architecture Styles/Patterns
-* [top-5-architectures](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
+* [top-5-architecture Patterns](https://techbeacon.com/top-5-software-architecture-patterns-how-make-right-choice)
 * [Microservices on AWS Whitepaper](https://docs.aws.amazon.com/aws-technical-content/latest/microservices-on-aws/microservices-on-aws.pdf?icmpid=link_from_whitepapers_page)
 * AWS reInvent 2016 : [From Monolithic to Microservices](https://www.youtube.com/watch?v=oRIYtOsAlzk)
 * [refactor monolith into microservice stategies](https://www.nginx.com/blog/refactoring-a-monolith-into-microservices/)
