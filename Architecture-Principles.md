@@ -24,6 +24,11 @@ Mostly suited for batch and event-driven workloads. Something that need variable
 * Serverless Framework
 * AWS SAM (Serverless Application Modules)
 
+# Design Principles
+Principles that can be applied to building applications for 
+* [SOLID](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) Principle
+* [12 Factor](https://12factor.net) & beyond [15 Factor](https://content.pivotal.io/blog/beyond-the-twelve-factor-app) (addition of telemetry, security and API-First)
+
 ## Common Terms & Definitions
 ### Layer vs Tier
 Tiers are the physical deployments of Layers. Tier is a unit of deployment, where as Layer is logical separation of responsibility
