@@ -28,7 +28,7 @@ Mostly suited for batch and event-driven workloads. Something that need variable
 Principles that can be applied to building applications for 
 * [SOLID](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) Principle
 * [12 Factor](https://12factor.net) & beyond [15 Factor](https://content.pivotal.io/blog/beyond-the-twelve-factor-app) (addition of telemetry, security and API-First)
-* [Data Sharing between Microservices](https://www.linkedin.com/pulse/code-better-ddd-bounded-context-microservices-balazs-hideghety)
+* see [Microservices patterns](../Microservices-Patterns-&-Strategies)
 
 ## Common Terms & Definitions
 ### Layer vs Tier
