@@ -19,7 +19,7 @@ Following are essential principles to evaluate if your applications can embrace 
 Strategies for breaking monoliths into microservices
 * [Best-practices-for-building-a-microservice-architecture](https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture)
 * [Data sharing between Micorservices](https://www.linkedin.com/pulse/code-better-ddd-bounded-context-microservices-balazs-hideghety
-
+* Using CQRS/Event Sourcing 
 ### Examples
 * Springboot microservice with H2 DB
 * Springboot microservice with Mongo DB
