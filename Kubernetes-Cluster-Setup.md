@@ -1,6 +1,8 @@
 [[https://www.logolynx.com/images/logolynx/b5/b514b447981de9dfb76d29baffd7ec28.png]]
 ## Getting Started with Kuberbetes Cluster
 Following are possible options for standing up Kubernetes Cluster to play around. More solutions can be found at https://kubernetes.io/docs/setup/
+
+### Options
 * Local m/c
   * minikube - creates a single node cluster on local machine
   * Docker for desktop - includes kubernetes option
