@@ -31,7 +31,7 @@ By Far the simplest and quickest way of standing up Kubernetes cluster
 
 ### AWS - Elastic Container Service for Kubernetes (EKS)
 Real Easy setup, two options
-* Setup using AWS EKS Cluster through AWS Console
+#### Option 1 - Setup using AWS EKS Cluster through AWS Console
   * Follow [EKS getting started guide](https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html)
   * Hint: create a new use and grant all necessary permissions before proceeding
 
@@ -49,7 +49,7 @@ aws eks describe-cluster --name sam-k8s-cluster --query cluster.status --region 
 aws eks update-kubeconfig --name sam-k8s-cluster
 ```
 
-* Setup using kops on AWS
+#### Option2 - Setup using kops on AWS
   * Follow the guide https://ramhiser.com/post/2018-05-20-setting-up-a-kubernetes-cluster-on-aws-in-5-minutes/
   * Note: if your cluster name ends with *.k8s.local then it’s a gossip based cluster, kubernetes recognizes it and does not require you to create a DNS entry
 
