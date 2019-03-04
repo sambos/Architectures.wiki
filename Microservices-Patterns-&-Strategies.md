@@ -33,7 +33,13 @@ Inside an aggregate as a whole, consider it as a transaction boundry. An aggrega
 * Identify root entity from the entities as aggregate root.
 
 ### Rules of effective aggregate design
-An Aggregate 
+* Protect Business invariants inside aggregate boundary
+* Design small aggregates
+  * start from smaller aggregates to avoid possible overlapping transactional boundaries with large aggregates spanning multiple entities. Multiple users may modify different parts of large aggregate and cause consistency violations (one tx will fail while not the other)
+  * large aggregates could potentially create large footprints in memory causing GC problems.
+* Reference other aggregates by identity only
+* Update Other aggregates using eventual consistency
+
 
 
 
