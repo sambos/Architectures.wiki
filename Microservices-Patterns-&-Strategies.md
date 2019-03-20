@@ -17,6 +17,7 @@ Following are essential principles to evaluate if your applications can embrace 
 
 ### Best Practices
 Strategies for breaking monoliths into microservices
+* [Good Presentation on concepts](https://www.slideshare.net/arafkarsh/microservices-architecture-workshop-part-14)
 * [Best-practices-for-building-a-microservice-architecture](https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture)
 * [Data sharing between Micorservices](https://www.linkedin.com/pulse/code-better-ddd-bounded-context-microservices-balazs-hideghety
 * Using CQRS/Event Sourcing 
