@@ -45,6 +45,5 @@ Inside an aggregate as a whole, consider it as a transaction boundry. An aggrega
 
 
 ### Examples
-* Springboot microservice with H2 DB
-* Springboot microservice with Mongo DB
-* Springboot microservice with Cassandra DB
+* [Worked Examples](https://github.com/sambos/micro-services)
+
