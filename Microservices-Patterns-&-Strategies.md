@@ -27,6 +27,7 @@ Identify Domains and sub Domains as bounded context
 Model aggregates for each bounded context
 
 ### Design Principles for Aggregates
+[Good article on Refactoring from Anemic Models to DDD Entities](http://pragmatists.pl/blog/2017/04/refactoring-from-anemic-model-to-ddd/)
 * Identify aggregates for each bounded context
 * Each aggregate will have one or more entities and value objects. The Aggregate root entity names the aggregate concept as a whole and has a global unique identity, its unique across all other aggregates.
 Inside an aggregate as a whole, consider it as a transaction boundry. An aggregate is a transactional consistency boundary. Inside an aggregate, everything must be consistent and upto-date at the end of transaction. No two aggregates will participate in a single transaction, each aggreage will be bound to its own transaction context and consistent within its own single transaction boundry.
