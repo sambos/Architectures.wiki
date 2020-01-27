@@ -21,3 +21,4 @@ Besides spring can auto inject some functionality based on their availability in
 
 ## Examples
 * http://www.springboottutorial.com/spring-boot-projects-with-code-examples
+* http://www.springboottutorial.com/spring-boot-application-configuration
