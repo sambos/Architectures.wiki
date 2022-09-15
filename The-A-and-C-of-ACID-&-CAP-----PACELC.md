@@ -15,6 +15,7 @@ High Availability may not be the same as CAP Availability - Here is a good watch
 
 ### PACELC
 An alternative to CAP Theorem is PACELC
+"In case of network partition a system can favor either **A**vailability or **C**onsistency **E**lse you can favor **L**atency or **C**onsistency."
 * Trade-offs of Consistency and Availability in the presence of Partition, AND Trade-offs of Latency and Consistency when there is no partition
 
 Linearizability vs Sequential Consistency
